@@ -184,6 +184,10 @@ Edit the general explanatory paragraph below if you want to change the pitch.
 This is a pilot workshop, testing out a lesson that is still under development. The lesson authors would appreciate any feedback you can give them about the lesson content and suggestions for how it could be further improved.
 {% endif %}
 
+<div class="text-center my-3">
+  <a href="https://eveeno.com/118945070" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">Register via eveeno</a>
+  <a href="{{ '/prepare/' | relative_url }}" class="btn btn-outline-primary btn-lg">Prepare for the workshop</a>
+</div>
 
 {% comment %}
 LOCATION
@@ -535,59 +539,10 @@ of code below the Schedule `<h2>` header below with
 <hr/>
 
 
-{% comment %}
-SETUP
-
-Delete irrelevant sections from the setup instructions.  Each
-section is inside a 'div' without any classes to make the beginning
-and end easier to find.
-
-This is the other place where people frequently make mistakes, so
-please preview your site before committing, and make sure to run
-'tools/check' as well.
-{% endcomment %}
-
-<h2 id="setup">Setup</h2>
-<p>
-  To participate in a
-  {% if site.carpentry == "swc" %}
-  Software Carpentry
-  {% elsif site.carpentry == "dc" %}
-  Data Carpentry
-  {% elsif site.carpentry == "lc" %}
-  Library Carpentry
-  {% elsif site.carpentry == "hpcc" %}
-  High-Performance Computing Carpentry
-  {% endif %}
-  workshop, you will need access to software as described below.
-  In addition, you will need an up-to-date web browser.
-</p>
-<p>
-  We maintain a list of common issues that occur during installation as a reference for instructors that may be useful on the
-  <a href="{{site.swc_github}}/workshop-template/wiki/Configuration-Problems-and-Solutions">Configuration Problems and Solutions wiki page</a>.
-</p>
-
-
-{% comment %}
-For online workshops, the section below provides:
-- installation instructions for the Zoom client
-- recommendations for setting up Learners' workspace so they can follow along the instructions and the videoconferencing
-
-If you do not use Zoom for your online workshop, edit the file `_includes/install_instructions/videoconferencing.html` to include the relevant installation instructions.
-{% endcomment %}
-
-{% if online != "false" %}
-  {% include install_instructions/videoconferencing.html %}
-{% endif %}
-
-
-{% comment %}
-These are the installation instructions for the tools used during the workshop.
-{% endcomment %}
-
-{% assign setup_file = site.carpentry | append: '/setup.html' %}
-{% if isOfficial %}
-  {% include {{ setup_file }} %}
-{% elsif site.carpentry == "incubator" %}
-  Please check the "Setup" page of <a href="{{site.incubator_lesson_site}}">the lesson homepage</a> for instructions to follow to obtain the software and data you will need to follow the lesson.
-{% endif %}
+<div class="card mb-2" id="setup">
+  <h5 class="card-header">Setup</h5>
+  <div class="card-body text-center">
+    <p>Please install the required software and download the lesson data <strong>before</strong> the workshop.</p>
+    <a href="{{ '/prepare/' | relative_url }}" class="btn btn-primary btn-lg">Prepare for the workshop</a>
+  </div>
+</div>
