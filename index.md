@@ -9,8 +9,8 @@ latitude: "51.427393"     # decimal latitude of workshop venue - this should be 
 longitude: "6.800079"    # decimal longitude of the workshop venue - this should be a number greater than or equal to -180, and less than or equal to 180 (use https://www.latlong.net)
 humandate: "Jul 14, 2027"    # human-readable dates for the workshop (e.g., "Feb 17-18, 2020")
 humantime: "09:00 am - 12:00 pm"    # human-readable times for the workshop e.g., "9:00 am - 4:30 pm CEST (7:00 am - 2:30 pm UTC)"
-startdate: 2027-07-08      # machine-readable start date for the workshop in YYYY-MM-DD format like 2015-01-01
-enddate: 2027-07-08        # machine-readable end date for the workshop in YYYY-MM-DD format like 2015-01-02
+startdate: 2027-07-14      # machine-readable start date for the workshop in YYYY-MM-DD format like 2015-01-01
+enddate: 2027-07-14        # machine-readable end date for the workshop in YYYY-MM-DD format like 2015-01-02
 instructor: ["Sarah Ann Stock"] # boxed, comma-separated list of instructors' names as strings, like ["Kay McNulty", "Betty Jennings", "Betty Snyder"]
 helper: []     # boxed, comma-separated list of helpers' names, like ["Marlyn Wescoff", "Fran Bilas", "Ruth Lichterman"]
 email: ["sarah.stock@uni-due.de"]    # boxed, comma-separated list of contact email addresses for the host, lead instructor, or whoever else is handling questions, like ["marlyn.wescoff@example.org", "fran.bilas@example.org", "ruth.lichterman@example.org"]
